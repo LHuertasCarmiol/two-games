@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+  color: #222;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+h1,
+h2 {
+  color: blue;
+}
+
+.tab-buttons {
+  margin: 25px 0;
+}
+
+.tab-btn {
+  font-size: 1.2rem;
+  padding: 12px 24px;
+  margin: 0 4px;
+  border: none;
+  border-radius: 6px;
+  background-color: lightgray;
+  color: black;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background-color: blue;
+  color: white;
+}
+
+.game-section {
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.choice-buttons button,
+#guessBtn,
+#newGameBtn {
+  font-size: 1rem;
+  padding: 8px 16px;
+  margin: 6px;
+  cursor: pointer;
+}
+
+.coin-image-wrap {
+  margin: 20px 0;
+}
+
+#coinImage {
+  width: 280px;
+  max-width: 100%;
+}
+
+.coin-message {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  min-height: 90px;
+}
+
+.score-line {
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+
+.instructions {
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.guess-form {
+  margin: 20px 0;
+}
+
+#guessInput {
+  width: 150px;
+  padding: 8px;
+  font-size: 1rem;
+}
+
+.previous-guesses {
+  font-size: 1.1rem;
+}
+
+.guess-result {
+  font-size: 1.2rem;
+  padding: 12px;
+  display: inline-block;
+  margin-top: 10px;
+  min-height: 30px;
+}
+
+.too-high {
+  background-color: #ffd6d6;
+  color: blue;
+}
+
+.too-low {
+  background-color: #d6f0ff;
+  color: blue;
+}
+
+.correct {
+  background-color: #b8f5b8;
+  color: green;
+}

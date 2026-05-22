@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shall We Play A Game?</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main class="container">
+        <h1>Luis Huertas</h1>
+        <h1>Shall We Play a Game?</h1>
+
+        <div class="tab-buttons">
+            <button id="coinTab" class="tab-btn">Coin Toss</button>
+            <button id="guessTab" class="tab-btn">Guessing Game</button>
+        </div>
+
+        <!-- Coin Toss -->
+        <section id="coinSection" class="game-section hidden">
+            <h2>Toss a Coin</h2>
+
+            <div id="coinChoiceButtons" class="choice-buttons">
+                <button data-choice="heads">Heads</button>
+                <button data-choice="tails">Tails</button>
+            </div>
+
+            <div class="coin-image-wrap">
+                <img id="coinImage" src="images/both.jpg" alt="Coin image" />
+            </div>
+
+            <div id="coinMessage" class="coin-message"></div>
+
+            <p id="coinScore" class="score-line">Wins = 0 &nbsp;&nbsp; Losses = 0</p>
+        </section>
+
+        <!-- Guessing Game -->
+        <section id="guessSection" class="game-section hidden">
+            <h2>Guessing Game</h2>
+
+            <p class="instructions">
+                I have selected a random number between 1 and 100.<br />
+                See if you can guess it in 10 turns or fewer.<br />
+                I'll tell you if your guess was too high or too low.
+            </p>
+
+            <div class="guess-form">
+                <label for="guessInput">Enter a guess:</label>
+                <input type="number" id="guessInput" min="1" max="100" />
+                <button id="guessBtn">Guess</button>
+            </div>
+
+            <p id="previousGuesses" class="previous-guesses">Previous guesses:</p>
+            <p id="guessResult" class="guess-result"></p>
+            <button id="newGameBtn" class="hidden">Start new game</button>
+        </section>
+    </main>
+
+    <script src="tabs.js"></script>
+    <script src="coin.js"></script>
+    <script src="guess.js"></script>
+</body>
+
+</html>
